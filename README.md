@@ -31,22 +31,7 @@ Self-cleaning panel array
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A[Title, abstract,<br>claims] --> B[Word TF-IDF]
-    A --> C[Character TF-IDF]
-    B --> D[Logistic regression]
-    B --> E[Calibrated linear SVM]
-    B --> F[Linear model with SGD]
-    C --> D
-    C --> E
-    C --> F
-    D --> G[Average of the<br>probabilities]
-    E --> G
-    F --> G
-    G --> H[One threshold<br>per label]
-    H --> I[Labels]
-```
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/flow-dark.svg"><img src="docs/flow-light.svg" alt="The patent text becomes word and character TF-IDF, which feed three linear models. Their probabilities are averaged and compared with one threshold per label" width="100%"></picture>
 
 1. **Words and characters.** Word TF-IDF captures the vocabulary. Character TF-IDF recognises word forms, compounds and
    spelling variants, common in patent language.
