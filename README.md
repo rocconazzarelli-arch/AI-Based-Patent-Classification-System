@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/cover-dark.svg"><img src="docs/cover-light.svg" alt="An invented patent abstract is read, its important words light up, and each technical field gets a probability; those above the threshold are assigned" width="100%"></picture>
+<img src="docs/cover.svg" alt="An invented patent abstract is read, its important words light up, and each technical field gets a probability; those above the threshold are assigned" width="100%">
 
 # AI-Based Patent Classification
 
@@ -31,7 +31,7 @@ Self-cleaning panel array
 
 ## How it works
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/how-dark.svg"><img src="docs/how-light.svg" alt="A patent abstract is split into words and into short runs of letters; three models give each field a probability, the three are averaged, and Solar and Robotics end past the middle" width="100%"></picture>
+<img src="docs/film.svg" alt="The important words of an invented patent become numbers, one field multiplies them by its own weights and adds them up, a curve turns the sum into a probability. Three models are averaged, and Solar and Robotics end past one half" width="100%">
 
 These are the real scores of the miniature version, whose line is at 50% for every field. In the full study each field
 has its own line, chosen on a validation set, because rare fields need a lower bar than common ones. Averaging three models
