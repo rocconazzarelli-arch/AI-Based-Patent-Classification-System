@@ -31,14 +31,11 @@ Self-cleaning panel array
 
 ## How it works
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/flow-dark.svg"><img src="docs/flow-light.svg" alt="The patent text becomes word and character TF-IDF, which feed three linear models. Their probabilities are averaged and compared with one threshold per label" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/how-dark.svg"><img src="docs/how-light.svg" alt="A patent abstract is split into words and into short runs of letters; three models give each field a probability, the three are averaged, and Solar and Robotics end past the middle" width="100%"></picture>
 
-1. **Words and characters.** Word TF-IDF captures the vocabulary. Character TF-IDF recognises word forms, compounds and
-   spelling variants, common in patent language.
-2. **Three linear models.** Each looks at the same text with a different loss. Averaging their probabilities is steadier
-   than any one of them.
-3. **One threshold per label.** Rare labels need a lower bar than common ones. Each threshold is chosen on a validation
-   set, to favour finding the relevant patents.
+These are the real scores of the miniature version, whose line is at 50% for every field. In the full study each field
+has its own line, chosen on a validation set, because rare fields need a lower bar than common ones. Averaging three models
+trained with different losses is steadier than trusting any one of them.
 
 The notebook also trains neural networks and sentence embeddings on the same task, compares them, and tries many
 combinations of text fields.
